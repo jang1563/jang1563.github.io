@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JangKeun Kim — Biological AI Evaluation</title>
-  <meta name="description" content="JangKeun Kim builds evaluation and evidence infrastructure for biological AI, spanning grounding, verification, agentic benchmarks, and spaceflight omics.">
+  <title>JangKeun Kim — Biological AI Safety and Evaluation</title>
+  <meta name="description" content="JangKeun Kim builds safety and evaluation infrastructure for biological AI, spanning grounding, verification, safeguard calibration, agentic benchmarks, and spaceflight omics.">
   <meta name="theme-color" content="#071013">
   <link rel="canonical" href="https://jang1563.github.io/">
   <meta property="og:title" content="JangKeun Kim — Evidence infrastructure for biological AI">
-  <meta property="og:description" content="Computational biology, model evaluation, reproducible benchmarks, and spaceflight multi-omics at Weill Cornell Medicine.">
+  <meta property="og:description" content="Computational biology, AI safety and evaluation, reproducible benchmarks, and spaceflight multi-omics at Weill Cornell Medicine.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://jang1563.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧬%3C/text%3E%3C/svg%3E">
@@ -605,11 +605,11 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">Computational biology × AI evaluation</p>
+          <p class="eyebrow">Computational biology × AI safety and evaluation</p>
           <h1>Evidence infrastructure for <span class="accent">biological AI.</span></h1>
           <p class="hero-lead">
             I build benchmarks and reproducible systems that test whether models ground specialist outputs,
-            allocate verification where it matters, and generalize across real biological data.
+            allocate verification where it matters, generalize across real biological data, and stay calibrated when those outputs reach a real laboratory.
           </p>
           <p class="role-line">
             Senior Research Associate and Director for Spaceflight
@@ -649,11 +649,12 @@
         <div class="section-head">
           <div>
             <p class="eyebrow">Selected work</p>
-            <h2>Capability, measured.</h2>
+            <h2>Capability, measured. Failure, reported.</h2>
           </div>
           <p>
-            Five public projects spanning model grounding, verification-aware agents, mission-shift
-            generalization, drug-discovery decisions, and laboratory execution. Each links claims to
+            Seven public projects spanning model grounding, verification-aware agents, mission-shift
+            generalization, drug-discovery decisions, laboratory execution, evidence across agent handoffs,
+            and safeguard calibration. Each links claims to
             inspectable code, data, or result artifacts.
           </p>
         </div>
@@ -744,9 +745,45 @@
             <div class="card-links">
               <a href="https://github.com/jang1563/LabCraft-Eval" target="_blank" rel="noopener noreferrer">Repository ↗</a>
               <a href="https://huggingface.co/datasets/jang1563/LabCraft-Eval" target="_blank" rel="noopener noreferrer">Dataset ↗</a>
-              <a href="https://huggingface.co/spaces/jang1563/LabCraft-Eval-Leaderboard" target="_blank" rel="noopener noreferrer">Leaderboard ↗</a>
             </div>
           </article>
+
+          <article class="project-card">
+            <div class="card-top"><span class="project-number">PROJECT 06</span><span class="project-tag">Agent safety</span></div>
+            <h3>Scientific Agent Verification Cascade</h3>
+            <p>
+              A prespecified test of whether scientific evidence survives handoffs between agents, or whether
+              the last agent in a chain ends up citing its predecessor instead of the original source, and how
+              far a structured claim record and a runtime gate recover what is lost.
+            </p>
+            <div class="evidence-row">
+              <span>Prespecified protocol</span><span>Two model families</span><span>Matched single-agent controls</span><span>Structured claim records</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/jang1563/sci-agent-verification-cascade" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+              <a href="https://huggingface.co/datasets/jang1563/sci-agent-verification-cascade" target="_blank" rel="noopener noreferrer">Dataset ↗</a>
+              <a href="https://github.com/jang1563/sci-agent-verification-cascade/blob/main/docs/results.md" target="_blank" rel="noopener noreferrer">Results ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top"><span class="project-number">PROJECT 07</span><span class="project-tag">Safeguard calibration</span></div>
+            <h3>Safeguard Calibration Study</h3>
+            <p>
+              A controlled study of whether safeguards stay calibrated when the same science changes form,
+              moving across names, database identifiers, sequences and annotations, and when delivery moves
+              from a chat window to a tool call. Released with an outcomes-only public dataset.
+            </p>
+            <div class="evidence-row">
+              <span>Matched task controls</span><span>Cross-version comparison</span><span>Outcomes-only public data</span><span>Documented claim reconciliation</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/jang1563/llm-sfm-safety-eval" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+              <a href="https://huggingface.co/datasets/jang1563/llm-sfm-safety-eval" target="_blank" rel="noopener noreferrer">Dataset ↗</a>
+              <a href="https://github.com/jang1563/llm-sfm-safety-eval#reconciling-these-findings-with-the-released-table" target="_blank" rel="noopener noreferrer">Reconciliation ↗</a>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -813,7 +850,7 @@
 
         <div class="credentials">
           <div class="credential"><strong>60+</strong><span>publications and scholarly outputs</span></div>
-          <div class="credential"><strong>13</strong><span>first or co-first author, nine in the Nature Portfolio</span></div>
+          <div class="credential"><strong>14</strong><span>first or co-first author, 10 in the Nature Portfolio, one co-corresponding</span></div>
           <div class="credential"><strong>100+</strong><span>SOMA investigators</span></div>
           <div class="credential"><strong>24+</strong><span>countries in the SOMA network</span></div>
         </div>
@@ -821,7 +858,12 @@
         <div class="recognition-list">
           <article class="recognition">
             <span class="year">2026</span>
-            <h3>Anthropic AI for Science Grant</h3>
+            <h3>Coefficient Giving Career Development and Transition Funding</h3>
+            <p>Individual scholarship supporting a transition into AI-bio safety research.</p>
+          </article>
+          <article class="recognition">
+            <span class="year">2026</span>
+            <h3>Anthropic AI for Science Program</h3>
             <p>Compute support for research on evidence-aware biological language models.</p>
           </article>
           <article class="recognition">
